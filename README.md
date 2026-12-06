@@ -6,8 +6,7 @@ I'm a UK-based senior technical consultant passionate about Native, Android, iOS
 
 ⚡️ What I do:
 
-- Senior Software Engineer
-- Student Pilot ✈️
+- Senior Software Engineer 
 - Creator of [Sanwo](https://sanwo.dev)
 - Founder of [React Native Nigeria Community](https://reactnativenigeria.com) 
 - Technical Writer
