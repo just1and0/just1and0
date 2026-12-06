@@ -14,7 +14,4 @@ I'm a UK-based senior technical consultant passionate about Native, Android, iOS
 - Technical Writer
 - Hardware lover - I built a [smart mirror](https://www.linkedin.com/feed/update/urn:li:activity:7406622896237887488/) and control it from [Github](https://github.com/just1and0/smart-mirror-control)
 
-📫 How to reach me:   
-- [LinkedIn](https://www.linkedin.com/in/just1and0/)
-
 🥂 Cheers!
